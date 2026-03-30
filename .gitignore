@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+healthai-backend/.env
+healthai-backend/venv/
+__pycache__/
